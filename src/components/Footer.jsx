@@ -38,7 +38,7 @@ const Footer = () => {
                     {currentYear} Made with <FaHeart
                     className='text-red-500'/> by <span
                     className='font-semibold text-red-500'>
-                        QualiCode
+                        Kuldeep Singh Chouhan
                     </span>
                 </p>
             </div>

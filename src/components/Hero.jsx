@@ -80,7 +80,7 @@ const Hero = () => {
                             >
                                 &lt;
                             </span>
-                            Ui/Ux Designer & Frontend Developer
+                            Frontend Developer | React.js
                             <span
                                 className="text-gray-400"
                             >
@@ -89,14 +89,13 @@ const Hero = () => {
                         </h2>
                         <p className="mb-6 leading-relaxed max-w-md lg:max-w-lg
                         dark:text-gray-300 text-gray-700">
-                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                            Id doloribus saepe
+                            Frontend Developer based in Indore, building fast and responsive web applications with React.js, JavaScript (ES6+), Tailwind CSS, HTML5, and CSS3.
                         </p>
                         <div className="flex gap-8 mb-7">
                             {[
-                                { number: '1+', label: 'Years Learning Experience' },
-                                { number: '3+', label: 'Projects Done' },
-                                { number: '0+', label: 'Happy Clients' },
+                                { number: '2+', label: 'Live Projects' },
+                                { number: '10+', label: 'React Components' },
+                                { number: '5+', label: 'Core Technologies' },
                             ].map((stat, index) => (
                                 <div key={index} className="text-center">
                                     <div className="text-2xl font-bold
@@ -121,7 +120,7 @@ const Hero = () => {
                                 transition-all duration-300 transform
                                 hover:scale-105">
                                     <DownloadIcon size={18}/>
-                                    Download CV
+                                    Download Resume
                                 </button>
                             </a>
 

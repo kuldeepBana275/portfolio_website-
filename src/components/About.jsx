@@ -1,34 +1,29 @@
 import { ArrowRight } from 'lucide-react'
 import React from 'react'
-import {
-FaGithub,
-FaInstagram,
-FaTiktok, FaYoutube } from 'react-icons/fa'
+import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 import about from '../assets/about.png'
 
 const About = () => {
     const socialLinks = [
     {
-        icon: FaInstagram,
-        label: 'Instagram',
-        color: 'hover:text-pink-500 hover:border-pink-500/40'
+    icon: FaGithub,
+    label: 'GitHub',
+    href: 'https://github.com/kuldeepBana275',
+    color: 'hover:text-blue-500 hover:border-blue-500/40'
     },
     {
-        icon: FaTiktok,
-        label: 'TikTok',
-        color: 'hover:text-purple-500 hover:border-purple-500/40'
+    icon: FaLinkedin,
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/kuldeep-singh-chouhan-5b0405444',
+    color: 'hover:text-blue-600 hover:border-blue-600/40'
     },
     {
-        icon: FaGithub,
-        label: 'GitHub',
-        color: 'hover:text-blue-500 hover:border-blue-500/40'
-    },
-    {
-        icon: FaYoutube,
-        label: 'Youtube',
-        color: 'hover:text-red-500 hover:border-red-500/40'
+    icon: FaEnvelope,
+    label: 'Email',
+    href: 'mailto:kuldeepsinghchouhan275@gmail.com',
+    color: 'hover:text-red-500 hover:border-red-500/40'
     }
-    ]
+];
     return (
     <section id='about' className='min-h-screen flex items-center
             py-20 px-4 sm:px-6 overflow-hidden relative'>
@@ -58,22 +53,18 @@ const About = () => {
             </h2>
             <p className='text-base lg:text-lg mb-8 leading-relaxed
             dark:text-gray-300 text-gray-700 max-w-xl'>
-            Lorem ipsum dolor, sit amet consectetur adipisicing
-            elit. Vel error debitis commodi! Voluptas eveniet eius
-            ratione. Accusantium, commodi. Dicta repellat praesentium
-            officia voluptatum fugiat nisi reprehenderit a
-            consequatur. Accusamus, ratione.
+            I am a Frontend Developer based in Indore with a strong focus on building fast, responsive, and user-friendly web applications. I work with React.js, JavaScript (ES6+), Tailwind CSS, HTML5, and CSS3, turning ideas into clean, reusable code. Currently expanding my hands-on experience through real-world projects and always ready to contribute to a dynamic development team.
             </p>
             <div className='flex gap-4 mb-8'>
             {socialLinks.map((social, index) => {
                 const IconComponent = social.icon
                 return (
                 <a
-                    key={index}
-                    href="#"
-                    aria-label={social.label}
-                    data-aos='zoom-in'
-                    data-aos-delay={index * 100}
+                key={index}
+                href={social.href}
+                target={social.label === 'Email' ? '_self' : '_blank'}
+                rel="noopener noreferrer"
+                aria-label={social.label}
                     className={`w-12 h-12 rounded-full flex items-center
                     justify-center text-xl border border-gray-200
                     dark:border-gray-800 bg-white/50
