@@ -2,10 +2,10 @@ import React from 'react'
 
 const Skills = () => {
     const skills = [
-        { name: 'React Js', percentage: 90, color: '#61DAFB' },
-        { name: 'Tailwind CSS', percentage: 98, color: '#06B6D4'},
-        { name: 'Vue Js', percentage: 80, color: '#4FC08D' },
-        { name: 'Javascript' , percentage: 75, color: '#F7DF1E' },
+        { name: 'React Js', percentage: 85, color: '#61DAFB' },
+        { name: 'Tailwind CSS', percentage: 90, color: '#06B6D4'},
+        { name: 'HTML5 & CSS3', percentage: 95, color: '#4FC08D' },
+        { name: 'JavaScript' , percentage: 80, color: '#F7DF1E' },
     ]
     return (
         <section id='skills' className='min-h-screen flex items-center
@@ -38,8 +38,7 @@ const Skills = () => {
                     </h2>
                     <p className='mt-4 text-gray-600
                     dark:text-gray-300 max-w-2xl mx-auto'>
-                        Lorem ipsum dolor sit amet consectetur
-                        adipisicing elit.
+                        Core technologies I use to build fast, responsive, and modern web      applications.
                     </p>
                 </div>
                 <div className='grid grid-cols-2 md:grid-cols-4 gap-8
