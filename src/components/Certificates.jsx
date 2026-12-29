@@ -26,26 +26,26 @@ const itemVariants = {
 
 const Certificates = () => {
     const certificate = [
-    {
+  {
     id: 1,
     title: 'User Experience Design — Level 2 (Distinction, 80.0%)',
     issuer: 'Arena Animation (Aptech), Indore',
     date: '2026',
-    credentialUrl: '#'
+    credentialUrl: '/certificates/ux-level-2.pdf'
     },
     {
     id: 2,
     title: 'User Interface Design',
     issuer: 'Arena Animation (Aptech), Indore',
     date: '2026',
-    credentialUrl: '#'
+    credentialUrl: '/certificates/ui-design.pdf'
     },
     {
     id: 3,
     title: 'User Experience Design — Level 1',
     issuer: 'Arena Animation (Aptech), Indore',
     date: '2025',
-    credentialUrl: '#'
+    credentialUrl: '/certificates/ux-level-1.pdf'
     },
     {
     id: 4,
@@ -156,16 +156,20 @@ const Certificates = () => {
                                                 <span>{cert.date}</span>
                                             </div>
 
+                                            {cert.credentialUrl === '#' ? (
+                                            <span className='text-xs font-semibold text-yellow-600 dark:text-yellow-400'>
+                                                Ongoing
+                                            </span>
+                                            ) : (
                                             <a
-                                            href={cert.credentialUrl}
-                                            target='_blank'
-                                            rel='noopener noreferrer'
-                                            className='inline-flex items-center gap-1
-                                            text-xs font-semibold text-green-600
-                                            dark:text-green-400 hover:underline'
+                                                href={cert.credentialUrl}
+                                                target='_blank'
+                                                rel='noopener noreferrer'
+                                                className='inline-flex items-center gap-1 text-xs font-semibold text-green-600 dark:text-green-400 hover:underline'
                                             >
                                                 Verify <ExternalLink size={11}/>
                                             </a>
+                                            )}
                                         </div>
                                     </div>
                                 </motion.div>
