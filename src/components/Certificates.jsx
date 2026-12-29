@@ -26,35 +26,35 @@ const itemVariants = {
 
 const Certificates = () => {
     const certificate = [
-        {
-            id: 1,
-            title: 'Frontend Development',
-            issuer: 'Meta',
-            date: '2024',
-            credentialUrl: '#'
-        },
-        {
-            id: 2,
-            title: 'Frontend Development',
-            issuer: 'Meta',
-            date: '2025',
-            credentialUrl: '#'
-        },
-        {
-            id: 3,
-            title: 'Frontend Development',
-            issuer: 'Meta',
-            date: '2026',
-            credentialUrl: '#'
-        },
-        {
-            id: 4,
-            title: 'Frontend Development',
-            issuer: 'Meta',
-            date: '2027',
-            credentialUrl: '#'
-        }
-    ]
+    {
+    id: 1,
+    title: 'User Experience Design — Level 2 (Distinction, 80.0%)',
+    issuer: 'Arena Animation (Aptech), Indore',
+    date: '2026',
+    credentialUrl: '#'
+    },
+    {
+    id: 2,
+    title: 'User Interface Design',
+    issuer: 'Arena Animation (Aptech), Indore',
+    date: '2026',
+    credentialUrl: '#'
+    },
+    {
+    id: 3,
+    title: 'User Experience Design — Level 1',
+    issuer: 'Arena Animation (Aptech), Indore',
+    date: '2025',
+    credentialUrl: '#'
+    },
+    {
+    id: 4,
+    title: 'Frontend Developer Internship (Ongoing)',
+    issuer: 'Alphawizz Technologies, Indore',
+    date: '2026 – 2027',
+    credentialUrl: '#'
+    }
+];
     return (
         <section id='certificates'
         className='min-h-screen flex items-center relative overflow-hidden
@@ -164,7 +164,7 @@ const Certificates = () => {
                                             text-xs font-semibold text-green-600
                                             dark:text-green-400 hover:underline'
                                             >
-                                                Verity <ExternalLink size={11}/>
+                                                Verify <ExternalLink size={11}/>
                                             </a>
                                         </div>
                                     </div>
