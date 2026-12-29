@@ -1,4 +1,3 @@
-import React from 'react'
 import { FaGithub, FaHeart, FaLinkedin, FaTwitter } from 'react-icons/fa'
 
 const Footer = () => {
@@ -18,18 +17,22 @@ const Footer = () => {
                 </div>
                 <div className='flex gap-4'>
                     <a
-                    href="#"
-                    className='hover:text-red-500 transition-colors'>
+                        href="https://github.com/kuldeepBana275"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className='hover:text-red-500 transition-colors'>
                         <FaGithub size={20}/>
                     </a>
                     <a
-                    href="#"
-                    className='hover:text-red-500 transition-colors'>
+                        href="https://www.linkedin.com/in/kuldeep-singh-chouhan-5b0405444"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className='hover:text-red-500 transition-colors'>
                         <FaLinkedin size={20}/>
                     </a>
                     <a
-                    href="#"
-                    className='hover:text-red-500 transition-colors'>
+                        href="#"
+                        className='hover:text-red-500 transition-colors'>
                         <FaTwitter size={20}/>
                     </a>
                 </div>
