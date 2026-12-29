@@ -1,4 +1,3 @@
-
 import React, { useRef } from 'react'
 import project1 from '../assets/project1.png'
 import project2 from '../assets/project2.png'
@@ -17,46 +16,57 @@ const Projects = () => {
         {
             id: 1,
             image: project1,
-            title: '3D Portfolio Website',
-            desc: 'Lorem, ipsum dolor sit amet consectetur adipisicing e',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            title: 'NOVA E-Commerce',
+            desc: 'Full-stack e-commerce web app built with React, Tailwind CSS, Node.js, Express, and MongoDB.',
+            tags: ['React Js', 'Tailwind CSS', 'Node.js', 'MongoDB'],
+            github: 'https://github.com/kuldeepBana275/nova-ecommerce',
+            live: 'https://nova-ecommerce-eight.vercel.app/'
         },
         {
             id: 2,
             image: project2,
-            title: '3D Portfolio Website',
-            desc: 'Lorem, ipsum dolor sit amet consectetur adipisicing e',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            title: 'Bazaarly E-Commerce',
+            desc: 'Modern responsive e-commerce frontend featuring product listings, cart flow, and clean UI.',
+            tags: ['React Js', 'Tailwind CSS', 'JavaScript'],
+            github: 'https://github.com/kuldeepBana275/bazaarly-ecommerce',
+            live: 'https://bazaarly-ecommerce.vercel.app/'
         },
         {
             id: 3,
             image: project3,
-            title: '3D Portfolio Website',
-            desc: 'Lorem, ipsum dolor sit amet consectetur adipisicing e',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            title: 'Dental Clinic Web App',
+            desc: 'Responsive dental clinic web application featuring modern UI/UX and smooth navigation.',
+            tags: ['React Js', 'Tailwind CSS', 'JavaScript'],
+            github: 'https://github.com/kuldeepBana275/dental-clinic-react',
+            live: 'https://dental-clinic-react-tau.vercel.app/'
         },
         {
             id: 4,
             image: project4,
-            title: '3D Portfolio Website',
-            desc: 'Lorem, ipsum dolor sit amet consectetur adipisicing e',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            title: 'E-Commerce UI/UX (Figma)',
+            desc: 'Interactive four-page Figma prototype covering Home, Products, Cart, and Checkout flows.',
+            tags: ['Figma', 'UI/UX', 'Prototyping'],
+            github: '', // Khali hai isliye Code link hide rahega
+            live: 'https://www.figma.com/proto/moGuHjb7Pq1r9VUkepNhRG/Untitled?node-id=1-2&t=XXO0btrsWajRBBYz-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2'
         },
         {
             id: 5,
             image: project5,
-            title: '3D Portfolio Website',
-            desc: 'Lorem, ipsum dolor sit amet consectetur adipisicing e',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            title: 'Personal Developer Portfolio',
+            desc: 'Responsive personal portfolio website showcasing frontend projects, UI/UX work, and skills.',
+            tags: ['React Js', 'Tailwind CSS', 'Vercel'],
+            github: 'https://github.com/kuldeepBana275/portfolio_website-',
+            live: 'https://portfolio-website-ochre-theta-47.vercel.app/'
         },
         {
             id: 6,
             image: project6,
             title: '3D Portfolio Website',
             desc: 'Lorem, ipsum dolor sit amet consectetur adipisicing e',
-            tags: ['React Js', 'Tailwind CSS', 'Framer Motion']
+            tags: ['React Js', 'Tailwind CSS', 'Framer Motion'],
+            github: '#',
+            live: '#'
         },
-
     ]
     const infiniteProjects = [...projectsData, ...projectsData, ...projectsData ]
 
@@ -179,28 +189,32 @@ const Projects = () => {
                                     <div className='flex items-center gap-4
                                         pt-2 border-t dark:border-zinc-800/80
                                         border-gray-100'>
-                                        <a
-                                            href="#"
-                                            target='_blank'
-                                            rel='noopener noreferrer'
-                                            className='inline-flex items-center gap-1.5
-                                                text-xs font-medium transition-colors
-                                                duration-300 dark:text-gray-400
-                                                text-gray-600 dark:hover:text-white
-                                                hover:text-black'>
-                                            <FaGithub size={14} /> Code
-                                        </a>
-                                        <a
-                                            href="#"
-                                            target='_blank'
-                                            rel='noopener noreferrer'
-                                            className='inline-flex items-center gap-1.5
-                                                text-xs font-medium transition-colors
-                                                duration-300 dark:text-gray-400
-                                                text-gray-600 dark:hover:text-white
-                                                hover:text-black'>
-                                            <ExternalLink size={14} /> Live Demo
-                                        </a>
+                                        {project.github && (
+                                            <a
+                                                href={project.github}
+                                                target='_blank'
+                                                rel='noopener noreferrer'
+                                                className='inline-flex items-center gap-1.5
+                                                    text-xs font-medium transition-colors
+                                                    duration-300 dark:text-gray-400
+                                                    text-gray-600 dark:hover:text-white
+                                                    hover:text-black'>
+                                                <FaGithub size={14} /> Code
+                                            </a>
+                                        )}
+                                        {project.live && (
+                                            <a
+                                                href={project.live}
+                                                target='_blank'
+                                                rel='noopener noreferrer'
+                                                className='inline-flex items-center gap-1.5
+                                                    text-xs font-medium transition-colors
+                                                    duration-300 dark:text-gray-400
+                                                    text-gray-600 dark:hover:text-white
+                                                    hover:text-black'>
+                                                <ExternalLink size={14} /> Live Demo
+                                            </a>
+                                        )}
                                     </div>
                                 </div>
                             </div>
