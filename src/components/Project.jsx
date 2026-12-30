@@ -15,24 +15,6 @@ const Projects = () => {
     const projectsData = [
         {
             id: 1,
-            image: project1,
-            title: 'NOVA E-Commerce',
-            desc: 'Full-stack e-commerce web app built with React, Tailwind CSS, Node.js, Express, and MongoDB.',
-            tags: ['React Js', 'Tailwind CSS', 'Node.js', 'MongoDB'],
-            github: 'https://github.com/kuldeepBana275/nova-ecommerce',
-            live: 'https://nova-ecommerce-eight.vercel.app/'
-        },
-        {
-            id: 2,
-            image: project2,
-            title: 'Bazaarly E-Commerce',
-            desc: 'Modern responsive e-commerce frontend featuring product listings, cart flow, and clean UI.',
-            tags: ['React Js', 'Tailwind CSS', 'JavaScript'],
-            github: 'https://github.com/kuldeepBana275/bazaarly-ecommerce',
-            live: 'https://bazaarly-ecommerce.vercel.app/'
-        },
-        {
-            id: 3,
             image: project3,
             title: 'Dental Clinic Web App',
             desc: 'Responsive dental clinic web application featuring modern UI/UX and smooth navigation.',
@@ -41,7 +23,16 @@ const Projects = () => {
             live: 'https://dental-clinic-react-tau.vercel.app/'
         },
         {
-            id: 4,
+            id: 2,
+            image: project1,
+            title: 'NOVA E-Commerce',
+            desc: 'Full-stack e-commerce web app built with React, Tailwind CSS, Node.js, Express, and MongoDB.',
+            tags: ['React Js', 'Tailwind CSS', 'Node.js', 'MongoDB'],
+            github: 'https://github.com/kuldeepBana275/nova-ecommerce',
+            live: 'https://nova-ecommerce-eight.vercel.app/'
+        },
+        {
+            id: 3,
             image: project4,
             title: 'E-Commerce UI/UX (Figma)',
             desc: 'Interactive four-page Figma prototype covering Home, Products, Cart, and Checkout flows.',
@@ -49,6 +40,17 @@ const Projects = () => {
             github: '', // Khali hai isliye Code link hide rahega
             live: 'https://www.figma.com/proto/moGuHjb7Pq1r9VUkepNhRG/Untitled?node-id=1-2&t=XXO0btrsWajRBBYz-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2'
         },
+        {
+            id: 4,
+            image: project2,
+            title: 'Bazaarly E-Commerce',
+            desc: 'Modern responsive e-commerce frontend featuring product listings, cart flow, and clean UI.',
+            tags: ['React Js', 'Tailwind CSS', 'JavaScript'],
+            github: 'https://github.com/kuldeepBana275/bazaarly-ecommerce',
+            live: 'https://bazaarly-ecommerce.vercel.app/'
+        },
+        
+        
         {
             id: 5,
             image: project5,
@@ -61,7 +63,7 @@ const Projects = () => {
         {
             id: 6,
             image: project6,
-            title: '3D Portfolio Website',
+            title: 'Portfolio Website',
             desc: 'Lorem, ipsum dolor sit amet consectetur adipisicing e',
             tags: ['React Js', 'Tailwind CSS', 'Framer Motion'],
             github: '#',
