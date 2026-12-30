@@ -12,3 +12,20 @@ body {
 html {
   scroll-behavior: smooth;
 }
+/* Custom slim scrollbar for Projects */
+.custom-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #52525b; /* subtle grey */
+  border-radius: 999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: #ef4444; /* red on hover matching your theme */
+}

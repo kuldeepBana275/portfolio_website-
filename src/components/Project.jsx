@@ -134,8 +134,7 @@ const Projects = () => {
                 </div>
                 <div
                     ref={scrollRef}
-                    className='flex gap-6 snap-x snap-mandatory
-                    overflow-x-auto scroll-smooth w-full px-4 pb-4'>
+                    className='flex gap-6 snap-x snap-mandatory overflow-x-auto scroll-smooth w-full px-4 pb-4 custom-scroll'>
                     {infiniteProjects.map((project, index) => (
                         <div
                             key={`${project.id}-${index}`}
